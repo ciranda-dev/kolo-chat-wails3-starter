@@ -13,7 +13,7 @@ maintainer: "Ciranda <hello@ciranda.dev>"
 description: "Peer-to-peer desktop chat built with Kolo"
 vendor: "Ciranda"
 homepage: "https://kolo.ciranda.dev"
-license: "Apache-2.0"
+license: "MIT OR Apache-2.0"
 release: "1"
 
 contents:
